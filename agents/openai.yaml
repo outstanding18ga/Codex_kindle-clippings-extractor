@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kindle Clippings Extractor"
+  short_description: "从 Kindle 剪贴文件提取并清理书摘原文"
+  default_prompt: "Use $kindle-clippings-extractor to extract one book's original excerpts from My Clippings.txt."
